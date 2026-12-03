@@ -1,4 +1,4 @@
-DS 4021 — Pokémon Battle Outcome Prediction (Group 10)
+**DS 4021 — Pokémon Battle Outcome Prediction (Group 10)**
 Research question
 
 How accurately can machine learning models predict simulated Pokémon battle outcomes using base stats and type matchups, and which characteristics contribute most to prediction accuracy?
