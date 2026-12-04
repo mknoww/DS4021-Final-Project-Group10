@@ -11,7 +11,7 @@ Group of three. Each member completes a different modeling assignment, as requir
 | Student | Name | Assigned models | Notebook |
 |---|---|---|---|
 | Student 1 | Rudra Dave | Penalized logistic regression (Ridge, Lasso and ElasticNet compared; Lasso selected) and a Support Vector Machine | `NOTEBOOKS/student1_penalized_logreg_svm_pokemon.ipynb` |
-| Student 2 | Ngan Huynh | Bagging-type model (e.g., Random Forest) and boosting-type model (e.g., Gradient Boosting) | `NOTEBOOKS/[Ngan's notebook filename].ipynb` |
+| Student 2 | Ngan Huynh | Bagging-type model (e.g., Random Forest) and boosting-type model (e.g., Gradient Boosting) | `NOTEBOOKS/student2_ensemble_rf_gb_pokemon_nganhuynh.ipynb` |
 | Student 3 | Michael Know | One neural network implemented and trained in PyTorch | `NOTEBOOKS/student3_neural_network_pokemon_michaelknow.ipynb` |
 
 ## Data
