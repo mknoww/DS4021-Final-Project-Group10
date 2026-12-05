@@ -1,0 +1,8 @@
+,Mean when Pokémon 2 wins,Mean when Pokémon 1 wins,Correlation with pokemon_1_wins
+diff_Speed,-26.4,29.7,0.676
+diff_Total,-75.2,84.7,0.471
+diff_Attack,-15.7,17.7,0.363
+diff_Sp. Atk,-14.9,17.0,0.345
+diff_Sp. Def,-8.2,9.2,0.22
+diff_HP,-6.6,7.4,0.198
+diff_Defense,-3.3,3.8,0.079

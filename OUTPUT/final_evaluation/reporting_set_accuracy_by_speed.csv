@@ -1,0 +1,4 @@
+speed_relation,battles,model_accuracy,speed_rule_accuracy
+Pokémon 1 faster,4775,0.9637696335078534,0.9273298429319372
+Same speed,294,1.0,1.0
+Pokémon 1 slower,4931,0.9754613668627053,0.953761914418982
